@@ -32,3 +32,4 @@ data/raw/
 # Node
 frontend/node_modules/
 web/node_modules/
+pandoc-*.deb
